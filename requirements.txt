@@ -9,7 +9,7 @@ pillow
 IPython
 matplotlib
 easydict
-pyyaml==3.12
+pyyaml>=5.4,<7
 cmake
 future
 gdown
